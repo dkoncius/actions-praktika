@@ -2,6 +2,14 @@
 
 # Parodyti pakeitimus
 git status
+
+# Patikrinti ar yra pakeitimų
+if [[ -z "$(git status --porcelain)" ]]; then
+  echo "Nėra pakeitimų."
+  exit 0
+fi
+
+# Ar norime tęsti?
 read -r -p "Ar tęsti? (taip/ne): " atsakymas
 
 # Jei atsakymas ne "taip", sustok

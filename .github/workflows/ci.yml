@@ -1,0 +1,11 @@
+name: CI patikros
+on: push
+
+jobs:
+  patikros:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Parsisiųsti repozitoriją
+        uses: actions/checkout@v6
+      - name: Patikrinti svekinimo skriptą
+        run: ./pavyzdziai/sveikas-testas.sh

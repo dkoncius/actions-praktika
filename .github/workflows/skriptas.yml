@@ -5,5 +5,5 @@ jobs:
   task1:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout-latest
+      - uses: actions/checkout-latest@v6
       - run: ./failai/uzduotys/task1.sh

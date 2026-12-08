@@ -8,4 +8,4 @@ jobs:
       - name: Parsisiųsti repozitoriją
         uses: actions/checkout@v6
       - name: Patikrinti svekinimo skriptą
-        run: ./pavyzdziai/sveikas-testas.sh
+        run: ./failai/pavyzdziai/sveikas-testas.sh

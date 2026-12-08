@@ -1,0 +1,17 @@
+name: Grandinė
+on: push
+
+jobs:
+  testai:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Testai"; exit 1
+  surinkimas:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Surinkimas"
+  diegimas:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Testai"
+

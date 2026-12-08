@@ -1,10 +1,14 @@
 #!/usr/bin/env bash
 
-# Parodyk pakeitimus; jei komanda nepavyksta, sustok.
+# Jei ne git repozitorija, sustok.
 git status || exit 1
 
-# Paprašyk commit žinutės.
-read -r -p "Įrašyk commit žinutę: " commit_message
+# Jei nėra pakeitimų, sustok ir neprašyk žinutės.
+if [[ -z "$(git status --porcelain)" ]]; then
+  echo "Nėra pakeitimų."
+  exit 0
+fi
 
-# Pridėk, išsaugok ir išsiųsk pakeitimus.
+# Paprašyk žinutės ir išsiųsk pakeitimus.
+read -r -p "Įrašyk commit žinutę: " commit_message
 git add . && git commit -m "$commit_message" && git push

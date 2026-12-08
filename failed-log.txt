@@ -1,0 +1,6 @@
+darbas	Run echo "Task 2"; exit 1	﻿2026-12-07T18:37:46.5245919Z ##[group]Run echo "Task 2"; exit 1
+darbas	Run echo "Task 2"; exit 1	2026-12-07T18:37:46.5246629Z ^[[36;1mecho "Task 2"; exit 1^[[0m
+darbas	Run echo "Task 2"; exit 1	2026-12-07T18:37:46.5266097Z shell: /usr/bin/bash -e {0}
+darbas	Run echo "Task 2"; exit 1	2026-12-07T18:37:46.5266686Z ##[endgroup]
+darbas	Run echo "Task 2"; exit 1	2026-12-07T18:37:46.5311564Z Task 2
+darbas	Run echo "Task 2"; exit 1	2026-12-07T18:37:46.5322476Z ##[error]Process completed with exit code 1.

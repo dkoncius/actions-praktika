@@ -7,10 +7,12 @@ jobs:
     steps:
       - run: echo "Testai"; exit 1
   surinkimas:
+    needs: testai
     runs-on: ubuntu-latest
     steps:
       - run: echo "Surinkimas"
   diegimas:
+    needs: surinkimas
     runs-on: ubuntu-latest
     steps:
       - run: echo "Testai"

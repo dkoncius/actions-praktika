@@ -1,0 +1,12 @@
+name: CI uzduotys
+on: push
+
+jobs:
+  uzduotys:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Parsisiųsti repozitoriją
+        uses: actions/checkout@v6
+      - name: Patikrinti prekių skriptą
+        run: ./prekes-testas.sh
+        working-directory: failai/prekes

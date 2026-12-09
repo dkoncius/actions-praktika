@@ -4,7 +4,8 @@ KODAS=0
 
 
 # Testas patikrina ar failas yra
-if ./failo-patikra.sh README.md >/dev/null; then
+./failo-patikra.sh README.md >/dev/null || KODAS=$?
+if [[ "$KODAS" -eq 0 ]] ; then
   echo "[V] Esamo failo patikra pavyko"
 else
   echo "Esamo failo patikra nepavyko"

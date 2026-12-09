@@ -10,3 +10,6 @@ jobs:
       - name: Patikrinti prekių skriptą
         run: ./prekes-testas.sh
         working-directory: failai/prekes
+      - name: Patikrinti vaisių skriptą
+        run: ./vaisiai-testas.sh
+        working-directory: failai/vaisiai

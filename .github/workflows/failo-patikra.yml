@@ -3,8 +3,8 @@ on: push
 
 jobs:
   testas:
-  runs-on: ubuntu-latest
-  steps:
-    - uses: actions/checkout@v6
-      run: ./failo-patikra-testas.sh
-      working-directory: failai
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        run: ./failo-patikra-testas.sh
+        working-directory: failai

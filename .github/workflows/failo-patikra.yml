@@ -5,8 +5,6 @@ jobs:
   testas:
     runs-on: ubuntu-latest
     steps:
-      - name: Parsisiunčia repozitorija
         uses: actions/checkout@v6
-      - name: Tikrina failus
         run: ./failo-patikra-testas.sh
         working-directory: failai

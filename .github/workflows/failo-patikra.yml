@@ -5,7 +5,8 @@ jobs:
   testas:
     runs-on: ubuntu-latest
     steps:
-      - name: Tikrinam failus
+      - name: Užkraunam repozitorijos failus
         uses: actions/checkout@v6
+      - name: Leidžiam testą
         run: ./failo-patikra-testas.sh
         working-directory: failai

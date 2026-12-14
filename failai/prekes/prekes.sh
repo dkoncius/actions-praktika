@@ -6,6 +6,6 @@ if (($# == 0)); then
 fi
 
 for preke in "$@"; do
-    echo "Prekė: $preke"
+    echo "Produktas: $preke"
 done
 

@@ -6,7 +6,7 @@ PAVYKO=0
 KLAIDA=0
 
 # Tikrina kai statusas teisingas
-./http-status.sh 200 | KODAS=$?
+./http-status.sh 200 >/dev/null || KODAS=$?
 if [[ $KODAS -eq 0 ]]; then
   echo "200 patikra pavyko"
   PAVYKO=$((PAVYKO + 1))
@@ -17,15 +17,16 @@ else
 fi
 
 # Tikrina kai status neteisingas
-./http-status.sh 500 | KODAS=$?
-if [[ $KODAS -ne 1 ]]; then
+./http-status.sh 500 >/dev/null || KODAS=$?
+if [[ $KODAS -eq 1 ]]; then
   echo "500 patikra pavyko"
   PAVYKO=$((PAVYKO + 1))
 else
   echo "500 patikra nepavyko: kodas $KODAS"
-  KLAIDA =$((KLAIDA + 1))
+  KLAIDA=$((KLAIDA + 1))
   exit 1
 fi
 
 
 echo "Pavyko: $PAVYKO iš $((PAVYKO + KLAIDA))"
+

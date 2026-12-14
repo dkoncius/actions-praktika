@@ -14,11 +14,10 @@ fi
 
 # Testas patikrina ar failo nėra
 ./failo-patikra.sh REDME.md >/dev/null || KODAS=$?
-echo $KODAS
 if [[ "$KODAS" -eq 1 ]] ; then
   echo "[V] Trūkstamo failo patikra pavyko"
 else
-  echo "[V] Trūkstamo failo patikra nepavyko"
+  echo "Trūkstamo failo patikra nepavyko"
   exit 1
 fi
 

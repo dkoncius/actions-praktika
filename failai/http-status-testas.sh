@@ -23,7 +23,7 @@ if [[ $KODAS -ne 1 ]]; then
   PAVYKO=$((PAVYKO + 1))
 else
   echo "500 patikra nepavyko: kodas $KODAS"
-  KLAIDA =$((KLAIDA + 1))
+  KLAIDA=$((KLAIDA + 1))
   exit 1
 fi
 

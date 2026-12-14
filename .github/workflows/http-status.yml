@@ -7,5 +7,7 @@ jobs:
     steps:
       - name: Užkrauna repozitorijos failus 
         uses: actions/checkout@v6
+
+      - name: Leidžiam testą   
         run: ./http-status-testas.sh
         working-directory: failai

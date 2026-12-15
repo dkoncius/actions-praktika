@@ -8,7 +8,7 @@ OUT=$("$S" Obuolys Burokas)
 KODAS=$?
 
 # 1. Du vaisiai
-if [ "$OUT" == $'Pasiriktas vaisius: Obuolys\nPasirinktas vaisius: Burokas' ] && [ "$KODAS" -eq 0 ]; then
+if [ "$OUT" == $'Pasirinktas vaisius: Obuolys\nPasirinktas vaisius: Burokas' ] && [ "$KODAS" -eq 0 ]; then
   echo "✅ Du vaisiai"
   PASS=$((PASS + 1))
 else

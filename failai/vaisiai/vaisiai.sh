@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
  
 for vaisius in "$@"; do
-    echo "Vaisiai: $vaisius"
+    echo "Vaisius: $vaisius"
 done
 
